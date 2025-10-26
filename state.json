@@ -1,0 +1,147 @@
+{
+  "cookies": [
+    {
+      "name": "visid_incap_3139713",
+      "value": "/YiRRETOQ52Rr7Q7VFgq4IWOtmgAAAAAQUIPAAAAAADxgmRW6mcN+risZUJuIYPE",
+      "domain": ".qa.pepsico.com",
+      "path": "/",
+      "expires": 1788278343.673879,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "nlbi_3139713",
+      "value": "j29POZbJP0BxQyIJfzWG0QAAAABV3Y97Kh5WSTcRium+pI06",
+      "domain": ".qa.pepsico.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "incap_ses_740_3139713",
+      "value": "78VVZ9eoDEoZtSTbSQJFCoWOtmgAAAAAxmLWPuS8U8GDZHcjRSDdow==",
+      "domain": ".qa.pepsico.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "DT",
+      "value": "DI1YOO80YIlSbKMtsoBrGV5qQ",
+      "domain": "secure.ite.pepsico.com",
+      "path": "/",
+      "expires": 1791354511.808615,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "visid_incap_3247923",
+      "value": "yh9cKvqRRYuf1OHxl0IEp4+OtmgAAAAAQUIPAAAAAACYgtOsyoGyVB2x0/49ex9Y",
+      "domain": ".ite.pepsico.com",
+      "path": "/",
+      "expires": 1788278344.08598,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "incap_ses_740_3247923",
+      "value": "BmeROax+elWeuyTbSQJFCo+OtmgAAAAACpZY+osjFTBHi+YvZdyUkA==",
+      "domain": ".ite.pepsico.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "username",
+      "value": "",
+      "domain": "secure.ite.pepsico.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "okta_user_lang",
+      "value": "en",
+      "domain": "secure.ite.pepsico.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ln",
+      "value": "09450179",
+      "domain": "secure.ite.pepsico.com",
+      "path": "/",
+      "expires": 1788330516,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "JSESSIONID",
+      "value": "8F281FF6E2F602E5AB7667AC81B7C52A",
+      "domain": "secure.ite.pepsico.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "idx",
+      "value": "eyJ6aXAiOiJERUYiLCJ2ZXIiOiIxIiwiYWxpYXMiOiJlbmNyeXB0aW9ua2V5Iiwib2lkIjoiMDBvbm8wYW5lbkRqSEYyRTQwaDciLCJlbmMiOiJBMjU2R0NNIiwiYWxnIjoiZGlyIiwieHNpZCI6ImlkeFo5ckdTenlEU2oyamtZN0lRY0RFekEifQ..lxtBTm9sMiG7Lgmu.-4iFws1OQ45_7XtPcCVwV3bl6a4h-TW7-f-aKGQ5MQC0AHJuelur1IjfaEM4DDYrUPOUBycUHo82vAZues6jWCrXBzeppklK_JIf7LXnFpywXPT7IstzPqjVfS02xztHFlKeKMz5itw5MfnHsk32_RsYx0jpNVpflkqjEDPxZ59BsxCrm1ATjw01t7TBHgomhUy8ZmfyBUZ0FaM7a_pPJMqyMAlkRI7deXilCbWzCoQzYc6NqyyA36BTMe6zdEwSzw2o-U70OUpkqaKgo5UpmX8idGNNwLmnM7WAdmiaa8nKcx6Qn1NXhXRB00w5ZNZuvTgLdbPtFOl89YLrCROl_dLjUHNlIM3g_GFRxlp6YtGnbAmSM6x8kLudQXDKmX1A3iUMIkCcDoxnCOp-FZys3xHuWAJwZ2w9jzUJvZk6FqdeHxmLR8J0jR6BAeI2FOeLHWKvxEhnNs2bo-QdCM-wwQRJd3PUAQK4pRd42sgpMuIaTvn7THQZBHoF6Ta46z9EkD3eimSNHON_Z_TLUFug_a0lA0eWbjf28EXKVssCNJtKpOFVnj-Gx-tUYumUObA3d_SefPwYeNzgLEFxaW8iB4U_ka6tPkGvx4vyPn-4i2XGNtjk49k2ck9bJG5MSTR-uEfmEEcTbRKrDI9vhgtrgvFnhSNnSqqUDP3wKdScS9tvebhC6Yd28oJuykOIaELV8qR3L6PHhznqN8mEGyZWBjk6dZ60kaLimJdJKdmsCu3nZYKwWhw2Do6RwXLoryhv_T1CtkGWpdx7_C1P4_8jzj3yQYl8wbR_agm43N4Oeyh9Qxjf9JaLblBbmrGX05FyO415wLRbUyXixbThDAPaypgmp1pv8g2YFFQmKDRRdCsEmsmFrfx9nD93HHrHBj-SBUe_pFgz3I4IMHtQwYgu2068iwQuqMo5Boe-EFzLw-7xEZ6aWn5__2maPeUIlohVB4pZzLz0lQGmx6s7LMBGyHsCzcEMpNXsGu2MyCGz2p87ertevMVqqIDMFB1Eht8ZVVzvmduvPbxbrM7HnfWV0l1FqKIC89_rRaWQuCaem82WXdw_5_YnIiXk5GO1WEn4jWAry9ME0Mg6C80UE7ehF5z4UXWnacoMjKMTKD3ad2jWTzk.hDGlX9LHEuEypwkPdazhyg",
+      "domain": "secure.ite.pepsico.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "luf_-1830852923",
+      "value": "eyJ6aXAiOiJERUYiLCJ2ZXIiOiIxIiwiYWxpYXMiOiJlbmNyeXB0aW9ua2V5Iiwib2lkIjoiMDBvbm8wYW5lbkRqSEYyRTQwaDciLCJlbmMiOiJBMjU2R0NNIiwiYWxnIjoiZGlyIiwidGltZXN0YW1wIjoxNzU2Nzk0NTIwMjYzfQ..AhMk-Z8Im387-URU.BxY6o--MJVDYsDl-QeV5MzUG8e8IcNnEu30bpphkVV1ZAkly_q8BftvWbu9zu0aELos5ut8wLnBJ6_rkBpWK1OhRFyx7o3udsB2z-KWMPEOFFc33zcK9vhWnsQrc7HdTBn8LxOAioVMSYjwQ_iBKrxVEt_Z64pzmFBE8LuIgJnZrbAnm3ZlUGBvVoUGRMNAfFbx0r0LNZMDevxd1iCtkYHgFWadychn1in0-CwdNSuXKPKuXCPUe6-EMRkUL.o-QFSZQ-T3K2zaRSqimzpw",
+      "domain": "secure.ite.pepsico.com",
+      "path": "/",
+      "expires": 1759386520.474269,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://ibpfaui.qa.pepsico.com",
+      "localStorage": [
+        {
+          "name": "okta-cache-storage",
+          "value": "{\"https://secure.ite.pepsico.com/oauth2/default/.well-known/openid-configuration\":{\"expiresAt\":1756880910,\"response\":{\"issuer\":\"https://secure.ite.pepsico.com/oauth2/default\",\"authorization_endpoint\":\"https://secure.ite.pepsico.com/oauth2/default/v1/authorize\",\"token_endpoint\":\"https://secure.ite.pepsico.com/oauth2/default/v1/token\",\"userinfo_endpoint\":\"https://secure.ite.pepsico.com/oauth2/default/v1/userinfo\",\"registration_endpoint\":\"https://secure.ite.pepsico.com/oauth2/v1/clients\",\"jwks_uri\":\"https://secure.ite.pepsico.com/oauth2/default/v1/keys\",\"response_types_supported\":[\"code\",\"id_token\",\"code id_token\",\"code token\",\"id_token token\",\"code id_token token\"],\"response_modes_supported\":[\"query\",\"fragment\",\"form_post\",\"okta_post_message\"],\"grant_types_supported\":[\"authorization_code\",\"implicit\",\"refresh_token\",\"password\",\"urn:ietf:params:oauth:grant-type:device_code\",\"urn:openid:params:grant-type:ciba\",\"urn:okta:params:oauth:grant-type:otp\",\"http://auth0.com/oauth/grant-type/mfa-otp\",\"urn:okta:params:oauth:grant-type:oob\",\"http://auth0.com/oauth/grant-type/mfa-oob\"],\"subject_types_supported\":[\"public\"],\"id_token_signing_alg_values_supported\":[\"RS256\"],\"scopes_supported\":[\"factorPreferencePortal\",\"myCustom\",\"okta.myAccount.appAuthenticator.maintenance.manage\",\"okta.myAccount.appAuthenticator.maintenance.read\",\"okta.myAccount.appAuthenticator.manage\",\"okta.myAccount.appAuthenticator.read\",\"okta.myAccount.authenticators.manage\",\"okta.myAccount.authenticators.read\",\"okta.myAccount.email.manage\",\"okta.myAccount.email.read\",\"okta.myAccount.manage\",\"okta.myAccount.oktaApplications.read\",\"okta.myAccount.organization.read\",\"okta.myAccount.phone.manage\",\"okta.myAccount.phone.read\",\"okta.myAccount.profile.manage\",\"okta.myAccount.profile.read\",\"okta.myAccount.read\",\"openid\",\"profile\",\"email\",\"address\",\"phone\",\"offline_access\",\"device_sso\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"client_secret_jwt\",\"private_key_jwt\",\"none\"],\"claims_supported\":[\"iss\",\"ver\",\"sub\",\"aud\",\"iat\",\"exp\",\"jti\",\"auth_time\",\"amr\",\"idp\",\"nonce\",\"name\",\"nickname\",\"preferred_username\",\"given_name\",\"middle_name\",\"family_name\",\"email\",\"email_verified\",\"profile\",\"zoneinfo\",\"locale\",\"address\",\"phone_number\",\"picture\",\"website\",\"gender\",\"birthdate\",\"updated_at\",\"at_hash\",\"c_hash\"],\"code_challenge_methods_supported\":[\"S256\"],\"introspection_endpoint\":\"https://secure.ite.pepsico.com/oauth2/default/v1/introspect\",\"introspection_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"client_secret_jwt\",\"private_key_jwt\",\"none\"],\"revocation_endpoint\":\"https://secure.ite.pepsico.com/oauth2/default/v1/revoke\",\"revocation_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"client_secret_jwt\",\"private_key_jwt\",\"none\"],\"end_session_endpoint\":\"https://secure.ite.pepsico.com/oauth2/default/v1/logout\",\"request_parameter_supported\":true,\"request_object_signing_alg_values_supported\":[\"HS256\",\"HS384\",\"HS512\",\"RS256\",\"RS384\",\"RS512\",\"ES256\",\"ES384\",\"ES512\"],\"device_authorization_endpoint\":\"https://secure.ite.pepsico.com/oauth2/default/v1/device/authorize\",\"pushed_authorization_request_endpoint\":\"https://secure.ite.pepsico.com/oauth2/default/v1/par\",\"backchannel_token_delivery_modes_supported\":[\"poll\"],\"backchannel_authentication_request_signing_alg_values_supported\":[\"HS256\",\"HS384\",\"HS512\",\"RS256\",\"RS384\",\"RS512\",\"ES256\",\"ES384\",\"ES512\"],\"dpop_signing_alg_values_supported\":[\"RS256\",\"RS384\",\"RS512\",\"ES256\",\"ES384\",\"ES512\"],\"headers\":{\"cache-control\":\"max-age=86400, must-revalidate\",\"content-type\":\"application/json\",\"expires\":\"Wed, 03 Sep 2025 06:28:29 GMT\"}}},\"https://secure.ite.pepsico.com/oauth2/default/v1/keys\":{\"expiresAt\":1756880923,\"response\":{\"keys\":[{\"kty\":\"RSA\",\"alg\":\"RS256\",\"kid\":\"-5acvq1bXnUNONTnyK6FRRLI_40N_04mmqmhxHYVYmg\",\"use\":\"sig\",\"e\":\"AQAB\",\"n\":\"jgNsSIbNg7LuI7D8voCVX6U3BRMf-xY6FFp-lh-1VJ0aV3SlC4odiFw0X8pigyox4TXdPWgiNXgrUSM6xDR9NzpIEy2LUL6HAnu-LBFYwMHws2uKdZX54QPs3erojj1PM2LACZV9ZtEqNy7Zfxb5TY1DyJXI7FE2mNMkrfH_83APGiokeMMzv80e_qeNV7N0GVu7_coCCmDklvyJf47LIwH9Sr5FAdCOI3kPyIJOEd8iIkut05oUu0ren7lz8fbmnvGBoLa_awPQpcjrvSNS3OIZ6fQ__AiXEeCn8fFO81DpAvaNTWnASzB9KQM7OtznaN4eO-pTb_3iv6dBSxGV-w\"},{\"kty\":\"RSA\",\"alg\":\"RS256\",\"kid\":\"4Mk1aqHl5vroFzTNKJCoHfbYJSDpxpk-W7kfaB3xImY\",\"use\":\"sig\",\"e\":\"AQAB\",\"n\":\"w1OW1tfx9fniaHvXSBs2kW4BfFJOW8YmHT-zvBDliVovrrMhqKsXWEicSNphFLD4W0JOc3FB3YnxR732IKUrShI_YrgvSPnyBfnfxJjllbsXSZ2-Bo4eGdYrRcj3O2XEdwKoQf5BPrKznoRv5kgUMScUaP5nfLx-mf-stBf0CRIYDre9PKshT1_ludwGV24Bpl5kiPi_k-o_ZO3M1bEvoo5eO9yos12bU45z41gAjXTHom0GCLNelMLRvX7xCOoOQJ7iQlOiF4ULIAUy33v7krx_nop6qfr9Sjl1ObtdQ2_PnxuAZW5n1NDp9FEhp1vKtG2SVB-IvN5hc_f3ESP4uQ\"}],\"headers\":{\"cache-control\":\"max-age=7188419, must-revalidate\",\"content-type\":\"application/json\",\"expires\":\"Mon, 24 Nov 2025 11:15:39 GMT\"}}}}"
+        },
+        {
+          "name": "okta-original-uri-storage",
+          "value": "{}"
+        },
+        {
+          "name": "okta-shared-transaction-storage",
+          "value": "{}"
+        },
+        {
+          "name": "okta-token-storage",
+          "value": "{\"idToken\":{\"idToken\":\"eyJraWQiOiItNWFjdnExYlhuVU5PTlRueUs2RlJSTElfNDBOXzA0bW1xbWh4SFlWWW1nIiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiIwMHUyNnhkNmdsZm40bDVpRTBoOCIsIm5hbWUiOiJDaGFpdGFueWEgUmV2YWxsYSIsInZlciI6MSwiaXNzIjoiaHR0cHM6Ly9zZWN1cmUuaXRlLnBlcHNpY28uY29tL29hdXRoMi9kZWZhdWx0IiwiYXVkIjoiMG9hMjZtenN1bDEyNWtHbHgwaDgiLCJpYXQiOjE3NTY3OTQ1MjIsImV4cCI6MTc1Njc5ODEyMiwianRpIjoiSUQuZ05aQ2ZJQlZjLUtkck5LTEdqdWZzMklqUGRrVS1EWlc2TVE2dmJVMUllQSIsImFtciI6WyJtZmEiLCJrYmEiLCJwd2QiXSwiaWRwIjoiMDBvbm8wYW5lbkRqSEYyRTQwaDciLCJub25jZSI6InY5UkZuTTY5MHlxeXFBelRJUmVBODVYTHZGWVZDRnlRWmR0Q2FSd0xUOURSd0hrb2x5VVB1OHViNDV3Y1F6eDIiLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiJDaGFpdGFueWEuUi5Db250cmFjdG9yQHBlcHNpY28uY29tIiwiYXV0aF90aW1lIjoxNzU2Nzk0NTE5LCJhdF9oYXNoIjoiSGtSVEViaElIS2pMbnljOEpycU85ZyIsInBlcGFwcGFjY2Vzc2luc2lnaHRyb2xlcyI6W10sInVzZXJ1bmlxdWVuYW1lIjoiQ2hhaXRhbnlhLlIuQ29udHJhY3RvciIsImdwaWQiOiIwOTQ1MDE3OSIsImNvdW50cnlDb2RlIjoiVVMiLCJwZXBhcHBhZ21yb2xlcyI6W10sIkZpcnN0TmFtZSI6IkNoYWl0YW55YSIsInBlcGFwcG1pZWJhY2hyb2xlcyI6W10sInBlcGFwcG1pZWJhY2h3YXJlaG91c2UiOltdLCJMYXN0TmFtZSI6IlIiLCJ1c2VyZW1haWwiOiJDaGFpdGFueWEuUi5Db250cmFjdG9yQHBlcHNpY28uY29tIn0.NKT0xGx3sfosZMMyuG-2XLWCvkQZWbuGa9502_xWFTJR-ALic74JccIRglRwcnbLjXMsmHgG4-M9KD9O_fiyBWIm8wwPv6S9fhxPa2n6WAockXdvvUb9S-IKi7W8DgWebM7uOo7JUurIHr3HqwN7NSPmeVPtcJXVkJZQ-1MCjBGgQ_h08y9XG-lqzVRMjpAjYpcw54zkGr0AER1ry5kjYd5MFyNqwVwGLl91gOKqwVcdkaNq-G-ZI_rDfT1hLY2vNCVyrBhbNnm-MrOWB11ActRtG5_QQy9Raor59XUxUh625IjlC1wSNzwMuL1vBvq-9DIbodpFg0_lZ_kFHRVkwQ\",\"claims\":{\"sub\":\"00u26xd6glfn4l5iE0h8\",\"name\":\"Chaitanya Revalla\",\"ver\":1,\"iss\":\"https://secure.ite.pepsico.com/oauth2/default\",\"aud\":\"0oa26mzsul125kGlx0h8\",\"iat\":1756794522,\"exp\":1756798122,\"jti\":\"ID.gNZCfIBVc-KdrNKLGjufs2IjPdkU-DZW6MQ6vbU1IeA\",\"amr\":[\"mfa\",\"kba\",\"pwd\"],\"idp\":\"00ono0anenDjHF2E40h7\",\"nonce\":\"v9RFnM690yqyqAzTIReA85XLvFYVCFyQZdtCaRwLT9DRwHkolyUPu8ub45wcQzx2\",\"preferred_username\":\"Chaitanya.R.Contractor@pepsico.com\",\"auth_time\":1756794519,\"at_hash\":\"HkRTEbhIHKjLnyc8JrqO9g\",\"pepappaccessinsightroles\":[],\"useruniquename\":\"Chaitanya.R.Contractor\",\"gpid\":\"09450179\",\"countryCode\":\"US\",\"pepappagmroles\":[],\"FirstName\":\"Chaitanya\",\"pepappmiebachroles\":[],\"pepappmiebachwarehouse\":[],\"LastName\":\"R\",\"useremail\":\"Chaitanya.R.Contractor@pepsico.com\"},\"expiresAt\":1756798122,\"scopes\":[\"openid\",\"profile\",\"IBP/Forecast\"],\"authorizeUrl\":\"https://secure.ite.pepsico.com/oauth2/default/v1/authorize\",\"issuer\":\"https://secure.ite.pepsico.com/oauth2/default\",\"clientId\":\"0oa26mzsul125kGlx0h8\"},\"accessToken\":{\"accessToken\":\"eyJraWQiOiItNWFjdnExYlhuVU5PTlRueUs2RlJSTElfNDBOXzA0bW1xbWh4SFlWWW1nIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkY3Y1M3bHBjNUJLMkpYWTkyY294VjlQOElJTXYtblJYdmlyb19xM3BaTjAiLCJpc3MiOiJodHRwczovL3NlY3VyZS5pdGUucGVwc2ljby5jb20vb2F1dGgyL2RlZmF1bHQiLCJhdWQiOiJhcGk6Ly9kZWZhdWx0IiwiaWF0IjoxNzU2Nzk0NTIyLCJleHAiOjE3NTY3OTgxMjIsImNpZCI6IjBvYTI2bXpzdWwxMjVrR2x4MGg4IiwidWlkIjoiMDB1MjZ4ZDZnbGZuNGw1aUUwaDgiLCJzY3AiOlsib3BlbmlkIiwicHJvZmlsZSIsIklCUC9Gb3JlY2FzdCJdLCJhdXRoX3RpbWUiOjE3NTY3OTQ1MTksInBlcGFwcGZhdWlzZWN0b3IiOlsiTkEiXSwic3ViIjoiQ2hhaXRhbnlhLlIuQ29udHJhY3RvckBwZXBzaWNvLmNvbSIsIkdQSUQiOiIwOTQ1MDE3OSIsIkZpcnN0TmFtZSI6IkNoYWl0YW55YSIsInBlcGFwcG1pZWJhY2hyb2xlcyI6W10sInBlcFJlZ2lzdGVyZWQiOiJ0cnVlIiwibG9jYWxlIjoiVVMiLCJwZXBhcHBmYXVpcm9sZXMiOlsiRkEgVUkgUmVhZCBPbmx5IiwiRm9yZWNhc3QgQW5hbHlzdCIsIkRlbWFuZCBwbGFubmVyIl0sImdwaWQiOiIwOTQ1MDE3OSIsImRpc3BsYXluYW1lIjoiQ2hhaXRhbnlhIFIiLCJwZXBhcHBtaWViYWNod2FyZWhvdXNlIjpbXSwicGVwYXBwZmF1aW1hcmtldCI6WyJQQk5BIENhbmFkYSIsIlBCTkEgVVMiXSwiTGFzdE5hbWUiOiJSIiwiZW1haWwiOiJDaGFpdGFueWEuUi5Db250cmFjdG9yQHBlcHNpY28uY29tIn0.OaO0Ppm9JW3MTOEPqsvLM9tNQumygPxMXrSsUTwJrQAJ9xZFO4oL6SKmaDOLnzm6T-J3jCglzvnqOA7hh2DoQdQQqNrLzWNMWFt6SnbTuJz0wDiNKbgpOczJB8QxkfJZ4Uv9ffhd999eWpDPR-kIUj9DU5nnUmjuz-S3bGJx3_KJfuU5cjyymw0-8KMVUejG4BdF8S1SgrKDGd_pGTU0goAb6QXA0d2Sm7SH3eDh7c3EN7pXJx7iPKaA2n1C4DggZNUVk-L-AmeKmvzf5TMasT4LenjCmXtWNkbJoh-GrQZQDLjmd8Lc6ugA1zGhwaxNYKry82_pqUy5zGMCM3yOlQ\",\"claims\":{\"ver\":1,\"jti\":\"AT.F7cS7lpc5BK2JXY92coxV9P8IIMv-nRXviro_q3pZN0\",\"iss\":\"https://secure.ite.pepsico.com/oauth2/default\",\"aud\":\"api://default\",\"iat\":1756794522,\"exp\":1756798122,\"cid\":\"0oa26mzsul125kGlx0h8\",\"uid\":\"00u26xd6glfn4l5iE0h8\",\"scp\":[\"openid\",\"profile\",\"IBP/Forecast\"],\"auth_time\":1756794519,\"pepappfauisector\":[\"NA\"],\"sub\":\"Chaitanya.R.Contractor@pepsico.com\",\"GPID\":\"09450179\",\"FirstName\":\"Chaitanya\",\"pepappmiebachroles\":[],\"pepRegistered\":\"true\",\"locale\":\"US\",\"pepappfauiroles\":[\"FA UI Read Only\",\"Forecast Analyst\",\"Demand planner\"],\"gpid\":\"09450179\",\"displayname\":\"Chaitanya R\",\"pepappmiebachwarehouse\":[],\"pepappfauimarket\":[\"PBNA Canada\",\"PBNA US\"],\"LastName\":\"R\",\"email\":\"Chaitanya.R.Contractor@pepsico.com\"},\"expiresAt\":1756798122,\"tokenType\":\"Bearer\",\"scopes\":[\"openid\",\"profile\",\"IBP/Forecast\"],\"authorizeUrl\":\"https://secure.ite.pepsico.com/oauth2/default/v1/authorize\",\"userinfoUrl\":\"https://secure.ite.pepsico.com/oauth2/default/v1/userinfo\"}}"
+        }
+      ]
+    }
+  ]
+}

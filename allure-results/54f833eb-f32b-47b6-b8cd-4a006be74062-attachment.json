@@ -1,0 +1,8 @@
+{
+  "test": "PBNA_StatisticalForecastAnalysis_Graph_3Years",
+  "view": "Graph dropdown select 3 Years and Apply Filters",
+  "workerIndex": 0,
+  "start": "2025-10-26T11:45:16.541Z",
+  "end": "2025-10-26T11:45:29.138Z",
+  "loadTimeMs": 12597
+}

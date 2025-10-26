@@ -1,0 +1,3 @@
+✅ Login completed
+⏱️ SPA Load Time [Graph dropdown select 3 Years and Apply Filters]: 11325 ms
+📘 Final summary.xlsx generated in test-results

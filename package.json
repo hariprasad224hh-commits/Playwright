@@ -1,0 +1,24 @@
+{
+  "name": "ui-perf-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test:ui": "npx playwright test",
+    "test:lighthouse": "node scripts/lighthouse-audit.js",
+    "test:k6": "k6 run tests/ui-login-workflow.js",
+    "perf:test": "npm run test:ui && npm run test:lighthouse && npm run test:k6"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "allure-playwright": "^3.3.3",
+    "chrome-launcher": "^1.2.0",
+    "lighthouse": "^12.8.1",
+    "playwright": "^1.55.0"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "exceljs": "^4.4.0",
+    "nodemailer": "^7.0.6",
+    "xlsx": "^0.18.5",
+    "xlsx-populate": "^1.21.0"
+  }
+}

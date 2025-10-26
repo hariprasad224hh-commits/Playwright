@@ -1,0 +1,4 @@
+❌ Test failed: locator.click: Test ended.
+Call log:
+  - waiting for locator('xpath=(//select[contains(@class, \'cursor-pointer\')])[2]')
+

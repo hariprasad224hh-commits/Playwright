@@ -1,0 +1,35 @@
+{
+  "title": "Forecast analysis",
+  "measuredLoadTime": 29727,
+  "metrics": {
+    "loadTime": 1179.699999999255,
+    "domContentLoaded": 1176.199999999255,
+    "firstPaint": 1216,
+    "firstContentfulPaint": 1216,
+    "timeToFirstByte": 640.5999999977648,
+    "fullTiming": {
+      "connectStart": 1759755638887,
+      "secureConnectionStart": 0,
+      "unloadEventEnd": 0,
+      "domainLookupStart": 1759755638887,
+      "domainLookupEnd": 1759755638887,
+      "responseStart": 1759755639196,
+      "connectEnd": 1759755638887,
+      "responseEnd": 1759755639197,
+      "requestStart": 1759755638890,
+      "domLoading": 1759755639203,
+      "redirectStart": 0,
+      "loadEventEnd": 1759755639735,
+      "domComplete": 1759755639735,
+      "navigationStart": 1759755638556,
+      "loadEventStart": 1759755639735,
+      "domContentLoadedEventEnd": 1759755639732,
+      "unloadEventStart": 0,
+      "redirectEnd": 0,
+      "domInteractive": 1759755639212,
+      "fetchStart": 1759755638887,
+      "domContentLoadedEventStart": 1759755639731
+    }
+  },
+  "timestamp": "2025-10-06T13:00:45.172Z"
+}

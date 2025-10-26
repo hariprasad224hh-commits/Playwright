@@ -1,0 +1,4 @@
+✅ Login completed
+⏱️ Measured SPA Load Time for [Graph dropdown select 3 Years and Apply Filters]: 32455 ms
+📁 Timing data saved: C:\Users\purna\Downloads\Latest_Playwright\Playwrite (6)\PLAYWRITE\test-results\page-load-times.json
+📊 Excel updated: C:\Users\purna\Downloads\Latest_Playwright\Playwrite (6)\PLAYWRITE\test-results\load-times.xlsx

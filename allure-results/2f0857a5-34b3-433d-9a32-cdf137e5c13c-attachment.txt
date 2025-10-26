@@ -1,0 +1,4 @@
+❌ Test failed: ❌ dropDown interaction failed: locator.waitFor: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('xpath=(//label[contains(text(),"Past Duration")]/following-sibling::div//div)[1]') to be visible
+
